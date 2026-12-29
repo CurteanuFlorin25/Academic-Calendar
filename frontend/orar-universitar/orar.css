@@ -1,0 +1,37 @@
+.orar-filtre { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; align-items: end; margin-bottom: 24px; }
+.orar-filtre label { display: block; font-size: 14px; font-weight: 600; }
+.orar-filtre select { display: block; width: 100%; margin-top: 4px; padding: 8px; font-size: 16px; }
+.orar-butoane { grid-column: 1 / -1; }
+.orar-butoane a { margin-left: 12px; }
+.orar-tabel { width: 100%; border-collapse: collapse; margin: 0 0 24px; }
+.orar-tabel th, .orar-tabel td { padding: 8px 10px; text-align: left; border: 0; border-bottom: 1px solid #ddd; }
+.orar-tabel td:first-child { white-space: nowrap; font-weight: 600; }
+.orar-mesaj { padding: 12px 16px; border: 1px solid #ccc; }
+
+@media (max-width: 1060px) {
+	.orar-tabel thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+	.orar-tabel, .orar-tabel tbody, .orar-tabel tr, .orar-tabel td { display: block; width: auto; }
+	.orar-tabel tr { padding: 8px 0; border-bottom: 1px solid #ddd; }
+	.orar-tabel td { display: flex; gap: 12px; padding: 4px 0; border: 0; }
+	.orar-tabel td::before { content: attr(data-titlu); flex: 0 0 110px; font-weight: 400; opacity: .75; }
+}
+
+/* Potrivire cu tema Simple ResponsiveBlogily */
+.orar h3 { margin: 28px 0 8px; font-size: 22px; }
+.orar .orar-butoane button { padding: 10px 20px; border: 0; background: #000; color: #fff; font-size: 15px; cursor: pointer; }
+.orar .orar-butoane button:hover { background: #333; }
+.orar .orar-butoane a, .orar .orar-export a { color: #0b57a4; text-decoration: underline; }
+.orar .orar-butoane button:focus-visible, .orar a:focus-visible, .orar select:focus-visible { outline: 2px solid #0b57a4; outline-offset: 2px; }
+
+@media (min-width: 1061px) {
+	.orar-filtre { grid-template-columns: repeat(3, 1fr); }
+	/* aceleași lățimi în fiecare zi, ca să se alinieze coloanele */
+	.orar-tabel { table-layout: fixed; }
+	.orar-tabel th, .orar-tabel td { overflow-wrap: break-word; }
+	.orar-tabel th:nth-child(1) { width: 15%; }
+	.orar-tabel th:nth-child(2) { width: 23%; }
+	.orar-tabel th:nth-child(3) { width: 12%; }
+	.orar-tabel th:nth-child(4) { width: 14%; }
+	.orar-tabel th:nth-child(5) { width: 14%; }
+	.orar-tabel th:nth-child(6) { width: 22%; }
+}

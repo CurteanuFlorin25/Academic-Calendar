@@ -1,0 +1,38 @@
+{
+  "sali": [
+    { "numeSala": "Lab 304", "capacitate": 30, "cladire": "Corp A" },
+    { "numeSala": "Lab 101", "capacitate": 24, "cladire": "Corp A" },
+    { "numeSala": "Aula 1", "capacitate": 120, "cladire": "Corp B" },
+    { "numeSala": "Sala 12", "capacitate": 40, "cladire": "Corp B" }
+  ],
+  "grupe": [
+    { "codGrupa": "1A", "anStudiu": 1, "cicluStudii": "Licenta" },
+    { "codGrupa": "2A", "anStudiu": 2, "cicluStudii": "Licenta" },
+    { "codGrupa": "2B", "anStudiu": 2, "cicluStudii": "Licenta" },
+    { "codGrupa": "3A", "anStudiu": 3, "cicluStudii": "Licenta" },
+    { "codGrupa": "M1", "anStudiu": 1, "cicluStudii": "Master" }
+  ],
+  "cadre": [
+    { "nume": "Dr. Popescu Ion", "email": "ion.popescu@univ.ro", "functie": "Conferentiar", "departament": "Informatica" },
+    { "nume": "Dr. Ionescu Maria", "email": "maria.ionescu@univ.ro", "functie": "Profesor", "departament": "Informatica" },
+    { "nume": "Dr. Georgescu Ana", "email": "ana.georgescu@univ.ro", "functie": "Lector", "departament": "Informatica" }
+  ],
+  "discipline": [
+    { "nume": "Programare Web", "tip": "Laborator", "departament": "Informatica", "cicluStudii": "Licenta" },
+    { "nume": "Baze de date", "tip": "Curs", "departament": "Informatica", "cicluStudii": "Licenta" },
+    { "nume": "Algoritmi", "tip": "Curs", "departament": "Informatica", "cicluStudii": "Licenta" },
+    { "nume": "Algoritmi", "tip": "Seminar", "departament": "Informatica", "cicluStudii": "Licenta" },
+    { "nume": "Structuri de date", "tip": "Laborator", "departament": "Informatica", "cicluStudii": "Licenta" },
+    { "nume": "Securitate informatica", "tip": "Curs", "departament": "Informatica", "cicluStudii": "Master" }
+  ],
+  "orar": [
+    { "disciplina": "Programare Web", "tip": "Laborator", "cicluStudii": "Licenta", "anStudiu": 2, "grupa": "2B", "sala": "Lab 304", "cadruDidactic": "Dr. Popescu Ion", "zi": "Marti", "interval": "10:00 - 12:00", "anUniversitar": "2026-2027" },
+    { "disciplina": "Programare Web", "tip": "Laborator", "cicluStudii": "Licenta", "anStudiu": 2, "grupa": "2A", "sala": "Lab 304", "cadruDidactic": "Dr. Popescu Ion", "zi": "Marti", "interval": "12:00 - 14:00", "anUniversitar": "2026-2027" },
+    { "disciplina": "Baze de date", "tip": "Curs", "cicluStudii": "Licenta", "anStudiu": 2, "grupa": "2A", "sala": "Aula 1", "cadruDidactic": "Dr. Ionescu Maria", "zi": "Luni", "interval": "08:00 - 10:00", "anUniversitar": "2026-2027" },
+    { "disciplina": "Baze de date", "tip": "Curs", "cicluStudii": "Licenta", "anStudiu": 2, "grupa": "2B", "sala": "Aula 1", "cadruDidactic": "Dr. Ionescu Maria", "zi": "Luni", "interval": "10:00 - 12:00", "anUniversitar": "2026-2027" },
+    { "disciplina": "Algoritmi", "tip": "Curs", "cicluStudii": "Licenta", "anStudiu": 3, "grupa": "3A", "sala": "Aula 1", "cadruDidactic": "Dr. Georgescu Ana", "zi": "Miercuri", "interval": "12:00 - 14:00", "anUniversitar": "2026-2027" },
+    { "disciplina": "Algoritmi", "tip": "Seminar", "cicluStudii": "Licenta", "anStudiu": 3, "grupa": "3A", "sala": "Sala 12", "cadruDidactic": "Dr. Georgescu Ana", "zi": "Vineri", "interval": "08:00 - 10:00", "anUniversitar": "2026-2027" },
+    { "disciplina": "Securitate informatica", "tip": "Curs", "cicluStudii": "Master", "anStudiu": 1, "grupa": "M1", "sala": "Sala 12", "cadruDidactic": "Dr. Georgescu Ana", "zi": "Joi", "interval": "14:00 - 16:00", "anUniversitar": "2026-2027" },
+    { "disciplina": "Structuri de date", "tip": "Laborator", "cicluStudii": "Licenta", "anStudiu": 1, "grupa": "1A", "sala": "Lab 101", "cadruDidactic": "Dr. Popescu Ion", "zi": "Miercuri", "interval": "08:00 - 10:00", "anUniversitar": "2026-2027" }
+  ]
+}

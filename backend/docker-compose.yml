@@ -1,0 +1,51 @@
+services:
+  mongo:
+    image: mongo:8
+    container_name: orar-mongo
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_ROOT_USER}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_ROOT_PASSWORD}
+    volumes:
+      - mongo-data:/data/db
+    ports:
+      # doar de pe calculatorul tău, pentru Compass; 27017 e ocupat de MongoDB-ul instalat local
+      - "127.0.0.1:27018:27017"
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+
+  app:
+    build: .
+    container_name: orar-app
+    restart: unless-stopped
+    depends_on:
+      mongo:
+        condition: service_healthy
+    ports:
+      - "8081:8081"
+    environment:
+      SPRING_MONGODB_URI: mongodb://${MONGO_ROOT_USER}:${MONGO_ROOT_PASSWORD}@mongo:27017/Backend-Orar_Db?authSource=admin
+      JWT_SECRET: ${JWT_SECRET}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+      APP_CORS_ORIGINS: ${CORS_ORIGINS}
+      APP_SEED_ENABLED: ${SEED_ENABLED}
+      APP_EXPORT_DIRECTOR: /app/exports
+      LOGGING_FILE_NAME: /app/logs/backend-orar.log
+    volumes:
+      - app-exports:/app/exports
+      - app-logs:/app/logs
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8081/api/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 40s
+
+volumes:
+  mongo-data:
+  app-exports:
+  app-logs:
