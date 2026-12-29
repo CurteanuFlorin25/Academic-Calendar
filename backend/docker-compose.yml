@@ -1,3 +1,6 @@
+# Nume fix: volumele (baza de date) nu mai depind de numele folderului
+name: backend-orar
+
 services:
   mongo:
     image: mongo:8
